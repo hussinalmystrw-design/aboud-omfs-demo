@@ -1,0 +1,10 @@
+{
+  "name": "ABOUD OMFS Demo",
+  "short_name": "ABOUD OMFS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f9",
+  "theme_color": "#101d33",
+  "lang": "ar",
+  "dir": "rtl"
+}
